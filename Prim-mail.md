@@ -10,7 +10,8 @@ An object's email address is always in the form uuid@lsl.opensim.local
 ## Email paths
 - On the same simulator (sim-local): mail is delivered in the sim mail queue
 - On another simulator: mail is delivered by IMAP
-- On another grid: if the mailname (default @lsl.opensim.local) differs, it is send by SMTP, otherwise by IMAP
+- On another grid: if the mailname (default @lsl.opensim.local) differs, it is send by SMTP, otherwise by IMAP.
+
 By default sim-local mail is enabled on OpenSim/lickx; on upstream OpenSim even sim-local email is completely disabled.
 
 # In depth
@@ -60,7 +61,7 @@ maildirmake ~/Maildir
 exit
 ```
 
-# Set up Mutt for reading/debugging email
+## Set up Mutt for reading/debugging email
 It is useful to have a mail client to inspect any messages objects send, at least while setting up the mail system. Alpine doesn't work well with Maildir, but Mutt does:
 ```
 sudo apt-get install mutt
@@ -96,7 +97,7 @@ sudo su lslmail
 mutt
 ```
 
-# OpenSim.ini example
+## OpenSim.ini example
 Assumes a non-TLS Courier on localhost, with no SMTP server (outbound email disabled):
 ```
 [Startup]
