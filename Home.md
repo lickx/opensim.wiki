@@ -4,7 +4,7 @@ Welcome to the opensim wiki!
 - Setting up an [economy](Economy)
 - Adult and PIOF [flags](User-Flags)
 - New [configuration options](Configuration-Options)
-- Changes in scripting
+- Changes in [scripting](Scripting)
 
 
 
