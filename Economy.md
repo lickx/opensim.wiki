@@ -6,9 +6,9 @@ That's where currency comes in. It is a temporary placeholder for a good or serv
 More [info](http://opensimulator.org/wiki/Money) from upstream.
 
 # Systems available
-- G$ - [Gloebit module]() - backend handled by [Gloebit](https://gloebit.com)
-- your own grid currency - [opensim.currency module]() - backend (MoneyServer) handled by [Podex](https://www.podex.info/p/info-for-grid-owners.html)
-- your own grid currency - [opensim.currency module]() - backend (MoneyServer) run by yourself
+- G$ - [Gloebit module](https://github.com/lickx/opensim-moneymodule-gloebit) - backend handled by [Gloebit](https://gloebit.com)
+- your own grid currency - [opensim.currency module](https://github.com/lickx/opensim.currency) - backend handled by [Podex](https://www.podex.info/p/info-for-grid-owners.html)
+- your own grid currency - [opensim.currency module](https://github.com/lickx/opensim.currency) - backend run by yourself (MoneyServer)
 
 # Why not PayPal
 - PayPal discloses the buyers' real name, email address, and home address to the merchant
