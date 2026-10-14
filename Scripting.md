@@ -1,13 +1,13 @@
 # Changes as compared to upstream OpenSim
 
-It is wise to not use these new features in scripts that are going to be run while abroad on the hypergrid, ie. in attachments. Other sims may run other versions of OpenSim that do not have these features, resulting in the script not being able to compile or run at all.
+Take care when using these features in attachments or stuff that is going to be rezzed and used in upstream or other forks, because in that case the script will fail to compile and run.
 
 ## Constants
 
-Caution: For portability with upstream, use the actual value of the constant in your script, not its name.
-
 - [PAYMENT_INFO_ON_FILE](https://wiki.secondlife.com/wiki/PAYMENT_INFO_ON_FILE) = 1
 - [PAYMENT_INFO_USED](https://wiki.secondlife.com/wiki/PAYMENT_INFO_USED) = 2
+
+Portability: Use the constant value, not the constant name if scripts are going to be run on upstream or other forks (ie. in attachments)
 
 ## Functions
 
@@ -16,10 +16,12 @@ Caution: For portability with upstream, use the actual value of the constant in 
 - "grid" -> Returns grid name (on par with SL)
 - "mailname" -> Returns hostname part for e-mail addresses of inworld objects on this region (new) - this can be set with `internal_object_host` under `[Email]` in OpenSim.ini
 
+Portability: llGetEnv() returns an empty string if the simulator doesn't know the argument given to llGetEnv (ie. on upstream and other forks)
+
 ### [llApplyImpulse](https://wiki.secondlife.com/wiki/LlApplyImpulse), [llSetVelocity](https://wiki.secondlife.com/wiki/LlSetVelocity), [llSetAngularVelocity](https://wiki.secondlife.com/wiki/LlSetAngularVelocity)
 - The local parameter is respected (on par with SL)  
 
-Caution: For portability with upstream, when wanting to use local=TRUE (which is only available in OpenSim/lickx), multiply the vector with llGetRot(), and set local to FALSE. For example: llApplyImpulse((myvector*llGetRot()), FALSE);
+Portability: A portable way to use local=TRUE on upstream and other forks, is multiplying the vector with llGetRot(), and leave local set to FALSE. For example: ```llApplyImpulse((myvector*llGetRot()), FALSE);```
 
 ### [llGetTimeOfDay](https://wiki.secondlife.com/wiki/LlGetTimeOfDay), [llGetRegionTimeOfDay](https://wiki.secondlife.com/wiki/LlGetRegionTimeOfDay)
 - Now takes into account resp. parcel environment and region environment (on par with SL)
