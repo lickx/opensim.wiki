@@ -5,9 +5,6 @@ Default values are shown
     ; Disallow "take copy" of ANY object set as "Allow anyone to take a copy"
     ;take_copy_restricted = false
     
-    ; Whether hypergrid visitors can buy land
-    ;allow_hg_buy_land = true
-
 [YEngine]
     ; Used in inventory offer messages to show the giving object origin
     ; To make /decline work for RLVa inventory offers, this has to
@@ -45,9 +42,6 @@ Default values are shown
     ; The + is needed for older OpenSim versions (<0.9.3.1), after the space before the version (it means 'one or more spaces')
     ;DeniedClients = "Firestorm-Release(x64)? +4.7.7.48706|Firestorm-Release(x64)? +6.6.8.68380|Firestorm-Release(x64)? +6.6.16.70339|Firestorm-Releasex64 +7.1.9.74745|Firestorm-Release(x64)? +6.2.0|Firestorm-Release(x64)? +4.6.8.42696|Firestorm-Release(x64)? +6.3.2.58086|Firestorm-Release(x64)? +6.3.8.58105|Firestorm-Release(x64)? +6.4.13.63251|Firestorm-Release(x64)? +6.4.23.64823|Singularity Alpha( 64)? +1.8.7.7610"
 
-    ;# {ViewerDeniedMsg} {} {A message string} {"Access denied, your viewer is banned"}
-    ; The message people see who attempt to teleport with a denied viewer
-    ;ViewerDeniedMsg = "Access denied, your viewer is banned"
 
 ; Note the [SMTP] section has been renamed to [Email]
 [Email]
@@ -86,14 +80,6 @@ Default values are shown
 [GridInfoService]
     ; Needed for grid stats endpoint: http://example.com:8002/get_grid_stats
     GridService = "OpenSim.Services.GridService.dll:GridService"
-
-[GridUserService]
-    ; Set cache to false if you duplicate this service behind a load balancer
-    ;UseCache = true
-
-[PresenceService]
-    ; Set cache to false if you duplicate this service behind a load balancer
-    ;UseCache = true
 ```
 
 # Gloebit.ini (if you use our module)
