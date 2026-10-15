@@ -15,7 +15,7 @@ An object's email address is always in the form uuid@lsl.opensim.local
 By default sim-local mail is enabled on OpenSim/lickx; on upstream OpenSim even sim-local email is completely disabled.
 
 # In depth
-Email is not push, but pull; whenever the retrieving object calls [llGetNextEmail()](https://wiki.secondlife.com/wiki/LlGetNextEmail). Since inter-sim e-mail happens through a shared IMAP inbox, any simulators under your control that uses this same inbox can be interconnected through email.
+Receiving email is not push, but pull; whenever the retrieving object calls [llGetNextEmail()](https://wiki.secondlife.com/wiki/LlGetNextEmail). Since inter-sim (or even inter-grid) e-mail happens through a shared IMAP inbox, any simulators under your control that use this same inbox can be interconnected through email.
 
 You just need one dedicated, local or remote IMAP account for all sims and objects. 
 
@@ -123,7 +123,7 @@ Inbound mail from outside can be setup in two ways:
 
 The hard way (especially keeping it secure) is running your own mail server accepting mails for the lsl subdomain, with procmail moving any mail for the lsl subdomain to the lslmail user's Maildir. Running your own SMTP service is an advanced topic and should not be taken lightly, a misconfigured or insecure service can mean you land on several blacklists.
 
-The easy way is purchase a mail service for the lsl subdomain, and then setup a catch all for the subdomain. Setup a cron job to getmail/fetchmail from the remote server to your own server every 5 or 10 minutes. [More info here](https://askubuntu.com/questions/1497114/where-does-fetchmail-store-mail). In OpenSim.ini you would use your local IMAP, to avoid your mail provider getting hammered by llGetNextMail() in poorly written lsl scripts. This way mail from within the grid will be instant, while mail from outside the grid will be at the frequency of your cronjob.
+The easy way is purchase a mail service for the lsl subdomain, and then setup a catch all for the subdomain. Setup a cron job to getmail/fetchmail from the remote server to your own server every 5 or 10 minutes. [More info here](https://askubuntu.com/questions/1497114/where-does-fetchmail-store-mail). In OpenSim.ini you would use your local IMAP, to avoid your mail provider getting hammered by llGetNextMail() in poorly written lsl scripts. This way mail from within the grid will be instant, while mail from outside the grid will arrive at the maximum of the frequency of your cronjob.
 
 # Portable LSL method of getting object mail hostname
 ```
