@@ -39,7 +39,7 @@ Caution: The adult verified and PIOF flags of hypergrid visitors are not visible
 # Using the flags in scripted objects
 Get the status using [llRequestAgentData()](https://wiki.secondlife.com/wiki/LlRequestAgentData).
 
-Caution: the constants below only exist on OpenSim/lickx and Second Life. To make the script run on upstream or other forks, use the numerical value, not the constant name (see comments).
+Caution: the constants below only exist on OpenSim/lickx and Second Life. To make the script run on upstream or other forks, use the numerical value, not the constant name (see comments).  
 Caution2: The result of DATA_PAYINFO will only return a meaningful value for local grid users, for hypergrid users it will always return 0 (aka no PIOF)  
 
 ```
