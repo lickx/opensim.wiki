@@ -1,0 +1,5 @@
+- [OpenSimulator](https://opensimulator.org) - Official site of the OpenSimulator project
+- [OpenSimWorld](https://opensimworld.com) - Huge directory of places you can visit on the hypergrid
+- [Hypergrid Safari](https://hgsafari.blogspot.com/) - Travel journals of interesting destinations
+- [Kitely Market](https://www.kitely.com/market) - Marketplace for legal products, delivering to the hypergrid
+- [Travel light with a small Suitcase](https://en.wikiversity.org/wiki/Hypergrid_Resources_Library/Travel_Light_with_a_Small_Suitcase%21#) - Explanation of 'My Suitcase'
