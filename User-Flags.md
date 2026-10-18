@@ -48,7 +48,7 @@ default
     touch_end(integer i)
     {
         key kID = llDetectedKey(0);
-        llRequestAgentData(kID, DATA_PAYINFO); // PAYINFO = 8
+        llRequestAgentData(kID, DATA_PAYINFO); // DATA_PAYINFO = 8
     }
     
     dataserver(key kRequest, string sData)
