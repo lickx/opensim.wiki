@@ -5,6 +5,6 @@ Welcome to the opensim wiki!
 - Adult and PIOF [flags](User-Flags)
 - New [configuration options](Configuration-Options)
 - Changes in [scripting](Scripting)
-
+- [Useful resources](Useful-resources)
 
 
