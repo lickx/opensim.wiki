@@ -34,12 +34,12 @@ In OpenSim/lickx, this can be enforced for both estate and parcel access.
 When visitors who don't meet the conditions try to access a parcel with these flags, they will see and bump into banlines.
 On upstream OpenSim, the flags can only be enforced for estates, not parcels.
 
-Caution: The adult verified and PIOF flags of hypergrid visitors are not visible to a simulator. That means hypergrid visitors will always be blocked out of parcels that require PIOF and/or 18+. Most grids don't set these flags accordingly on their users.
+Caution: The adult verified and PIOF flags of hypergrid visitors are not visible to a simulator. That means hypergrid visitors will always be blocked out of parcels that require PIOF and/or 18+. Most grids don't even set these flags on their users.
 
 # Using the flags in scripted objects
 Get the status using [llRequestAgentData()](https://wiki.secondlife.com/wiki/LlRequestAgentData).
 
-Caution: the constants PAYMENT_INFO_ON_FILE and PAYMENT_INFO_USED are only defined in OpenSim/lickx, use their numeric equivalents (resp. 1 and 2) if scripts are to be run on upstream OpenSim (such as in attachments)  
+Caution: the constants below only exist on OpenSim/lickx and Second Life. To make the script run on upstream or other forks, use the numerical value, not the constant name (see comments).
 Caution2: The result of DATA_PAYINFO will only return a meaningful value for local grid users, for hypergrid users it will always return 0 (aka no PIOF)  
 
 ```
@@ -48,14 +48,14 @@ default
     touch_end(integer i)
     {
         key kID = llDetectedKey(0);
-        llRequestAgentData(kID, DATA_PAYINFO);
+        llRequestAgentData(kID, DATA_PAYINFO); // PAYINFO = 8
     }
     
     dataserver(key kRequest, string sData)
     {
         integer i = (integer)sData;
-        if (i & PAYMENT_INFO_ON_FILE) llOwnerSay("Payment info on file");
-        if (i & PAYMENT_INFO_USED) llOwnerSay("Payment info used");
+        if (i & PAYMENT_INFO_ON_FILE) llOwnerSay("Payment info on file"); // PAYMENT_INFO_ON_FILE = 1
+        if (i & PAYMENT_INFO_USED) llOwnerSay("Payment info used");       // PAYMENT_INFO_USED = 2
     }
 }
 ```
