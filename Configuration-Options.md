@@ -78,8 +78,17 @@ Default values are shown
 Default values are shown
 ```
 [GridInfoService]
-    ; Needed for grid stats endpoint: http://example.com:8002/get_grid_stats
-    GridService = "OpenSim.Services.GridService.dll:GridService"
+; Needed for grid stats endpoint: http://example.com:8002/get_grid_stats
+GridService = "OpenSim.Services.GridService.dll:GridService"
+
+[Groups]
+; Needed for the groupsservice
+LocalServiceModule = "OpenSim.Addons.Groups.dll:GroupsService"
+
+[HGFriendsService]
+; To make profiles and messaging work for newly made HG friends that
+; have never visited your grid before
+GridUserService = "OpenSim.Services.UserAccountService.dll:GridUserService"
 ```
 
 # Gloebit.ini (if you use our module)
