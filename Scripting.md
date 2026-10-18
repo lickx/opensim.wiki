@@ -7,7 +7,7 @@ Take care when using these features in attachments or stuff that is going to be 
 - [PAYMENT_INFO_ON_FILE](https://wiki.secondlife.com/wiki/PAYMENT_INFO_ON_FILE) = 1
 - [PAYMENT_INFO_USED](https://wiki.secondlife.com/wiki/PAYMENT_INFO_USED) = 2
 
-Portability: Use the constant value, not the constant name if scripts are going to be run on upstream or other forks (ie. in attachments)
+Portability: Use the constant value, not the constant name
 
 ## Functions
 
@@ -21,7 +21,7 @@ Portability: llGetEnv() returns an empty string if the simulator doesn't know th
 ### [llApplyImpulse](https://wiki.secondlife.com/wiki/LlApplyImpulse), [llSetVelocity](https://wiki.secondlife.com/wiki/LlSetVelocity), [llSetAngularVelocity](https://wiki.secondlife.com/wiki/LlSetAngularVelocity)
 - The local parameter is respected (on par with SL)  
 
-Portability: A portable way to use local=TRUE on upstream and other forks, is multiplying the vector with llGetRot(), and leave local set to FALSE. For example: ```llApplyImpulse((myvector*llGetRot()), FALSE);```
+Portability: When local=true is desired, the same effect can be achieved by multiplying the vector with llGetRot(), and leaving local set to FALSE (the default and only upstream option). For example: ```llApplyImpulse((myvector*llGetRot()), FALSE);```
 
 ### [llGetTimeOfDay](https://wiki.secondlife.com/wiki/LlGetTimeOfDay), [llGetRegionTimeOfDay](https://wiki.secondlife.com/wiki/LlGetRegionTimeOfDay)
 - Now takes into account resp. parcel environment and region environment (on par with SL)
