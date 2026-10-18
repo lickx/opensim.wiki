@@ -21,7 +21,7 @@ Portability: llGetEnv() returns an empty string if the simulator doesn't know th
 ### [llApplyImpulse](https://wiki.secondlife.com/wiki/LlApplyImpulse), [llSetVelocity](https://wiki.secondlife.com/wiki/LlSetVelocity), [llSetAngularVelocity](https://wiki.secondlife.com/wiki/LlSetAngularVelocity)
 - The local parameter is respected (on par with SL)  
 
-Portability: When local=true is desired, the same effect can be achieved by multiplying the vector with llGetRot(), and leaving local set to FALSE (the default and only upstream option). For example: ```llApplyImpulse((myvector*llGetRot()), FALSE);```
+Portability: When local=true is desired, the same effect can be achieved by multiplying the vector with llGetRot(), and leaving local set to FALSE (the default and only option used in upstream). For example: ```llApplyImpulse((myvector*llGetRot()), FALSE);```
 
 ### [llGetTimeOfDay](https://wiki.secondlife.com/wiki/LlGetTimeOfDay), [llGetRegionTimeOfDay](https://wiki.secondlife.com/wiki/LlGetRegionTimeOfDay)
 - Now takes into account resp. parcel environment and region environment (on par with SL)
