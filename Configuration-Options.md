@@ -15,6 +15,8 @@ Default values are shown
     ; In SL the prefix is: http://slurl.com/secondlife
     ;SlurlPrefix="http://slurl.opensim.local"
 
+; If you run Robust gridservices yourself, you can fill in the AccessControl section
+; in Robust.ini to make these settings gridwide rather than per-sim
 [AccessControl]
     ;# {AllowedClients} {} {Bar (|) separated list of allowed clients} {}
     ;; Bar (|) separated list of viewers which may gain access to the regions.
