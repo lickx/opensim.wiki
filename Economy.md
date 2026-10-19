@@ -25,9 +25,9 @@ Inworld:
 - Group creation fees
 - Tips to artists and venues
 - Charity fundraising
-- Handmade custom ordered products
+- Custom tailored, built-to-order products
 - Personal services (educational, spiritual, etc)
 
 Website (for example using the developer API from the backend):
 - Region sales
-- Various services: iar/oar backups, cold storage, relocation on worldmap, etc.
+- Various services: iar/oar backups, cold storage, region rename, region relocation on worldmap, etc.
