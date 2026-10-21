@@ -3,4 +3,4 @@
 - [Hypergrid Safari](https://hgsafari.blogspot.com/) - Travel journals of interesting destinations
 - [Kitely Market](https://www.kitely.com/market) - Marketplace for legal products, delivering to the hypergrid
 - [Travel light with a small Suitcase](https://en.wikiversity.org/wiki/Hypergrid_Resources_Library/Travel_Light_with_a_Small_Suitcase%21#) - Explanation of 'My Suitcase'
-- [Hypergrid Business](https://www.hypergridbusiness.com/) - Take the 'business' with a grain of salt, this site has news articles, trends and statistics about OpenSim and the hypergrid
+- [Hypergrid Business](https://www.hypergridbusiness.com/) - Take the 'business' with a grain of salt, this site has news, trends and statistics about OpenSimulator and the hypergrid
