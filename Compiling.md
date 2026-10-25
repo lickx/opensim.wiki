@@ -14,16 +14,16 @@ Tip: On Linux use Visual Studio Code or [Rider](https://www.jetbrains.com/rider/
 
 ## Clone this repo
 ```
-git clone https://git.lotix.org/lotek/opensim.git
+git clone https://github.com/lickx/opensim.git
 cd opensim
-git checkout lotix
+git checkout lickx
 cd ..
 ```
 
 ## OpenSimSearch addon
 Almost every grid uses this. It provides places/parcel search among other things.
 
-Since 2024-08-22, this is already included in opensim-lotix
+Since 2024-08-22, this is already included in opensim-lickx
 
 ## OpenSimMutelist addon
 Obsolete, as the inbuilt MuteListModule stores mutes in the 'MuteList' table now.
@@ -33,18 +33,18 @@ A hypergrid-compatible OpenSim currency
 
 Windows:
 ```
-git clone https://git.lotix.org/lotek/opensim-moneymodule-gloebit.git
+git clone https://github.com/lickx/opensim-moneymodule-gloebit.git
 cd opensim-moneymodule-gloebit
-git checkout lotix
+git checkout lickx
 cd ..
 xcopy /s /i opensim-moneymodule-gloebit\addon-modules\Gloebit opensim\addon-modules\Gloebit
 copy addon-modules\Gloebit\GloebitMoneyModule\Gloebit.ini.example opensim\bin\Gloebit.ini.example
 ```
 Linux:
 ```
-git clone https://git.lotix.org/lotek/opensim-moneymodule-gloebit.git
+git clone https://github.com/lickx/opensim-moneymodule-gloebit.git
 cd opensim-moneymodule-gloebit
-git checkout lotix
+git checkout lickx
 cd ..
 cp -R opensim-moneymodule-gloebit/addon-modules/Gloebit opensim/addon-modules
 cp addon-modules/Gloebit/GloebitMoneyModule/Gloebit.ini.example opensim/bin/Gloebit.ini.example
@@ -56,7 +56,7 @@ This module has to be cloned within the addon-modules folder of your OpenSim sou
 ```
 cd opensim
 cd addon-modules
-git clone https://git.lotix.org/lotek/opensim.currency.git
+git clone https://github.com/lickx/opensim.currency.git
 cd ..
 ```
 Prebuild should be run at least once.
