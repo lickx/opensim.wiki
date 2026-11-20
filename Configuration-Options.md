@@ -2,10 +2,10 @@
 Default values are shown
 ```
 [HGInventoryAccessModule]
-; With OutboundPermission ```false```, this means your creations by default
+; With OutboundPermission set to false, this means your creations by default
 ; are non exportable (ie. can't transfer to other grids) unless you toggle
-; them exportable in your creations' perms! If you want old non-secure
-; behaviour like upstream OpenSim, set this to ```true```
+; exportable perm in your creations' properties! If you want old non-secure
+; behaviour like upstream OpenSim, set this to true
 OutboundPermission = false
 ```
 
